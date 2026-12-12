@@ -5,8 +5,8 @@ Hourly EUR/USD and EUR/NOK rates, Europe/Oslo.
 
 | Pair | Rate | Change today | High | Low |
 |------|------|--------------|------|-----|
-| EUR/USD | 1.0807 | 0.00% | 1.0807 | 1.0807 |
-| EUR/NOK | 10.6951 | 0.00% | 10.6951 | 10.6951 |
+| EUR/USD | 1.0797 | 0.00% | 1.0797 | 1.0797 |
+| EUR/NOK | 10.7483 | 0.00% | 10.7483 | 10.7483 |
 
-Updated 11 December 2026, 21:10 Europe/Oslo.
+Updated 12 December 2026, 11:34 Europe/Oslo.
 <!-- FX-PULSE:END -->
